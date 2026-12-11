@@ -19,7 +19,7 @@ def index():
             (width / 2, 10),
             top.upper(),
             font=font,
-            fill="white",
+            fill="black",
             stroke_width=2,
             stroke_fill="black",
             anchor="mt"
@@ -28,7 +28,7 @@ def index():
             (width / 2, height - 10),
             bottom.upper(),
             font=font,
-            fill="white",
+            fill="black",
             stroke_width=2,
             stroke_fill="black",
             anchor="mb"
